@@ -1,6 +1,5 @@
 - 👋 Hi, I’m @albertvot
-- 👀 I’m interested in python & java
-- 🌱 I’m currently learning java
+- 👀 I’m interested in ai
 
 
 <!---
